@@ -5,8 +5,8 @@
  <filter id="glow" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#541017" stroke-opacity=".14"/></pattern>
  <clipPath id="frame"><rect width="1000" height="360" rx="18"/></clipPath>
- <clipPath id="glitchSlice1"><rect x="200" y="168" width="600" height="18"><animate attributeName="y" values="168;185;174;196;168" dur="0.45s" repeatCount="indefinite"/></rect></clipPath>
- <clipPath id="glitchSlice2"><rect x="200" y="232" width="600" height="10"><animate attributeName="y" values="232;240;228;236;232" dur="0.38s" repeatCount="indefinite"/></rect></clipPath>
+ <clipPath id="glitchSlice1"><rect x="200" y="168" width="600" height="18"><animate attributeName="y" values="168;185;174;196;168" dur="1.4s" repeatCount="indefinite"/></rect></clipPath>
+ <clipPath id="glitchSlice2"><rect x="200" y="232" width="600" height="10"><animate attributeName="y" values="232;240;228;236;232" dur="1.2s" repeatCount="indefinite"/></rect></clipPath>
 </defs>
 <g clip-path="url(#frame)"><rect width="1000" height="360" fill="#050609"/><rect width="1000" height="360" fill="url(#grid)"/><ellipse cx="500" cy="175" rx="420" ry="240" fill="url(#halo)"/>
 <g font-family="monospace" font-size="16" font-weight="600" fill="url(#fade)" opacity=".6">
@@ -63,29 +63,29 @@
 <g transform="translate(500 127)" fill="none" stroke="#ff354e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
 <path d="M-26 13 C-34 7 -37 -4 -33 -15 L-33 -27 L-20 -21 Q0 -30 20 -21 L33 -27 L33 -15 C37 -4 34 7 26 13 C21 18 13 20 8 20 L8 32 M-8 32 L-8 20 C-13 20 -21 18 -26 13 M-8 24 C-22 27 -24 18 -31 17"/>
 </g>
-<!-- Name with Constant Red Glyph Glitches -->
+<!-- Name with Slower, Less Frequent Red Glyph Glitches -->
 <g font-family="Consolas,Monaco,monospace" font-size="39" font-weight="700" letter-spacing="3" text-anchor="middle">
-  <text x="500" y="207" fill="#ff1e38" opacity="0.55" filter="url(#glow)">ANIRUDH ANIL
-    <animateTransform attributeName="transform" type="translate" values="-3 0; 2 -1; -1 1; 4 0; -2 0; 0 0" dur="0.28s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.7;0.15;0.85;0.2;0.65" dur="0.33s" repeatCount="indefinite"/>
+  <text x="500" y="207" fill="#ff1e38" opacity="0" filter="url(#glow)">ANIRUDH ANIL
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 0; -3 0; 2 -1; -2 1; 0 0" keyTimes="0;0.82;0.86;0.90;0.95;1" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;0.65;0.2;0.75;0" keyTimes="0;0.82;0.86;0.90;0.95;1" dur="4.5s" repeatCount="indefinite"/>
   </text>
   <text x="500" y="207" fill="#f5f5f7">ANIRUDH ANIL</text>
   <text x="500" y="207" fill="#ff2e4c" clip-path="url(#glitchSlice1)" filter="url(#glow)">4N1RUDH @N!L
-    <animateTransform attributeName="transform" type="translate" values="4 0; -5 0; 2 0; -3 0; 0 0" dur="0.24s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;0.95;0;0.85;0;0.9" dur="0.52s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 0; 4 0; -4 0; 2 0; 0 0" keyTimes="0;0.82;0.86;0.90;0.95;1" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;0.9;0.25;0.85;0" keyTimes="0;0.82;0.86;0.90;0.95;1" dur="4.5s" repeatCount="indefinite"/>
   </text>
 </g>
 <rect x="672" y="177" width="4" height="36" fill="#ff354e"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.45;.5;1" dur="1.2s" repeatCount="indefinite"/></rect>
-<!-- Details with Constant Red Glyph Glitches -->
+<!-- Details with Slower, Less Frequent Red Glyph Glitches -->
 <g font-family="Consolas,Monaco,monospace" font-size="14" letter-spacing="2" text-anchor="middle">
-  <text x="500" y="245" fill="#ff1e38" opacity="0.6" filter="url(#glow)">3RD YEAR B.TECH  /  COMPUTER SCIENCE
-    <animateTransform attributeName="transform" type="translate" values="2 0; -3 1; 1 -1; -2 0; 3 0" dur="0.31s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.25;0.8;0.15;0.75;0.3" dur="0.41s" repeatCount="indefinite"/>
+  <text x="500" y="245" fill="#ff1e38" opacity="0" filter="url(#glow)">3RD YEAR B.TECH  /  COMPUTER SCIENCE
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 0; 2 0; -3 1; 2 -1; 0 0" keyTimes="0;0.84;0.88;0.92;0.96;1" dur="5.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;0.7;0.2;0.65;0" keyTimes="0;0.84;0.88;0.92;0.96;1" dur="5.5s" repeatCount="indefinite"/>
   </text>
   <text x="500" y="245" fill="#ff6875">3RD YEAR B.TECH  /  COMPUTER SCIENCE</text>
   <text x="500" y="245" fill="#ff2e4c" clip-path="url(#glitchSlice2)" filter="url(#glow)">3RD Y34R B.T3CH  /  C0MPUT3R SC!3NC3
-    <animateTransform attributeName="transform" type="translate" values="-4 0; 3 0; -2 0; 4 0; 0 0" dur="0.26s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.9;0;0.85;0;0.95;0" dur="0.47s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 0; -3 0; 3 0; -2 0; 0 0" keyTimes="0;0.84;0.88;0.92;0.96;1" dur="5.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;0.85;0.2;0.85;0" keyTimes="0;0.84;0.88;0.92;0.96;1" dur="5.5s" repeatCount="indefinite"/>
   </text>
 </g>
 <g font-family="Consolas,Monaco,monospace" font-size="12" letter-spacing="1" fill="#aeb0bb"><text x="35" y="33">&gt; SYSTEM.INIT // DEVELOPER PROFILE</text><text x="965" y="33" text-anchor="end" fill="#ff5264">● ONLINE</text><text x="35" y="335">BUILD • BREAK • LEARN • REPEAT</text><text x="965" y="335" text-anchor="end">EST. 2026</text></g>
