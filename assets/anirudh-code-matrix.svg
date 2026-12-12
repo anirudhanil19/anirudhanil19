@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-label="Anirudh Anil animated red code matrix developer banner">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-label="Anirudh Anil animated neon purple GitHub matrix banner">
 <defs>
- <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff3030" stop-opacity="0"/><stop offset=".45" stop-color="#ff3030" stop-opacity=".85"/><stop offset="1" stop-color="#ff3030" stop-opacity="0"/></linearGradient>
- <radialGradient id="halo"><stop stop-color="#a20b18" stop-opacity=".27"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+ <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b84dff" stop-opacity="0"/><stop offset=".45" stop-color="#b84dff" stop-opacity=".85"/><stop offset="1" stop-color="#b84dff" stop-opacity="0"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#7e22ce" stop-opacity=".27"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
  <filter id="glow" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#541017" stroke-opacity=".14"/></pattern>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#3b0764" stroke-opacity=".14"/></pattern>
  <clipPath id="frame"><rect width="1000" height="360" rx="18"/></clipPath>
  <clipPath id="glitchSlice1"><rect x="200" y="168" width="600" height="18"><animate attributeName="y" values="168;185;174;196;168" dur="1.4s" repeatCount="indefinite"/></rect></clipPath>
  <clipPath id="glitchSlice2"><rect x="200" y="232" width="600" height="10"><animate attributeName="y" values="232;240;228;236;232" dur="1.2s" repeatCount="indefinite"/></rect></clipPath>
@@ -60,12 +60,12 @@
 <text x="999" y="-430" opacity="0.5" letter-spacing="1" writing-mode="tb">C&gt;C}}&lt;FAF{FDD{/{EFDB&gt;B}<animate attributeName="y" from="-430" to="410" dur="10.45s" begin="-2.3s" repeatCount="indefinite"/></text>
 <text x="1020" y="-430" opacity="0.64" letter-spacing="1" writing-mode="tb">D&gt;F&gt;/EE&lt;/&lt;AF0A{}D1F1{F0<animate attributeName="y" from="-430" to="410" dur="13.5s" begin="-9.44s" repeatCount="indefinite"/></text>
 </g>
-<g transform="translate(500 127)" fill="none" stroke="#ff354e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+<g transform="translate(500 127)" fill="none" stroke="#c084fc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
 <path d="M-26 13 C-34 7 -37 -4 -33 -15 L-33 -27 L-20 -21 Q0 -30 20 -21 L33 -27 L33 -15 C37 -4 34 7 26 13 C21 18 13 20 8 20 L8 32 M-8 32 L-8 20 C-13 20 -21 18 -26 13 M-8 24 C-22 27 -24 18 -31 17"/>
 </g>
 <!-- Name Glitching In & Out with Red Glyphs -->
 <g font-family="Consolas,Monaco,monospace" font-size="39" font-weight="700" letter-spacing="3" text-anchor="middle">
-  <text x="500" y="207" fill="#ff1e38" opacity="0" filter="url(#glow)">ANIRUDH ANIL
+  <text x="500" y="207" fill="#a855f7" opacity="0" filter="url(#glow)">ANIRUDH ANIL
     <animateTransform attributeName="transform" type="translate" values="0 0; 0 0; -4 0; 3 -1; -3 1; 4 0; 0 0" keyTimes="0;0.78;0.82;0.86;0.90;0.95;1" dur="4.5s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;0;0.85;0.15;0.9;0.4;0" keyTimes="0;0.78;0.82;0.86;0.90;0.95;1" dur="4.5s" repeatCount="indefinite"/>
   </text>
@@ -73,26 +73,26 @@
     <animateTransform attributeName="transform" type="translate" values="0 0; 0 0; 2 0; -3 0; 2 1; -1 0; 0 0" keyTimes="0;0.78;0.82;0.86;0.90;0.95;1" dur="4.5s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="1;1;0.15;0.85;0.05;0.7;1" keyTimes="0;0.78;0.82;0.86;0.90;0.95;1" dur="4.5s" repeatCount="indefinite"/>
   </text>
-  <text x="500" y="207" fill="#ff2e4c" filter="url(#glow)" opacity="0">4N1RUDH @N!L
+  <text x="500" y="207" fill="#c084fc" filter="url(#glow)" opacity="0">4N1RUDH @N!L
     <animateTransform attributeName="transform" type="translate" values="0 0; 0 0; 4 0; -5 0; 3 0; -2 0; 0 0" keyTimes="0;0.78;0.82;0.86;0.90;0.95;1" dur="4.5s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;0;0.95;0.1;0.95;0.25;0" keyTimes="0;0.78;0.82;0.86;0.90;0.95;1" dur="4.5s" repeatCount="indefinite"/>
   </text>
 </g>
-<rect x="672" y="177" width="4" height="36" fill="#ff354e"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.45;.5;1" dur="1.2s" repeatCount="indefinite"/></rect>
+<rect x="672" y="177" width="4" height="36" fill="#c084fc"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.45;.5;1" dur="1.2s" repeatCount="indefinite"/></rect>
 <!-- Details Glitching In & Out with Red Glyphs -->
 <g font-family="Consolas,Monaco,monospace" font-size="14" letter-spacing="2" text-anchor="middle">
-  <text x="500" y="245" fill="#ff1e38" opacity="0" filter="url(#glow)">3RD YEAR B.TECH  /  COMPUTER SCIENCE
+  <text x="500" y="245" fill="#a855f7" opacity="0" filter="url(#glow)">3RD YEAR B.TECH  /  COMPUTER SCIENCE
     <animateTransform attributeName="transform" type="translate" values="0 0; 0 0; 3 0; -4 1; 3 -1; -2 0; 0 0" keyTimes="0;0.80;0.84;0.88;0.92;0.96;1" dur="5.5s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;0;0.8;0.2;0.85;0.3;0" keyTimes="0;0.80;0.84;0.88;0.92;0.96;1" dur="5.5s" repeatCount="indefinite"/>
   </text>
-  <text x="500" y="245" fill="#ff6875">3RD YEAR B.TECH  /  COMPUTER SCIENCE
+  <text x="500" y="245" fill="#d8b4fe">3RD YEAR B.TECH  /  COMPUTER SCIENCE
     <animateTransform attributeName="transform" type="translate" values="0 0; 0 0; -2 0; 3 0; -2 -1; 1 0; 0 0" keyTimes="0;0.80;0.84;0.88;0.92;0.96;1" dur="5.5s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="1;1;0.1;0.8;0.05;0.75;1" keyTimes="0;0.80;0.84;0.88;0.92;0.96;1" dur="5.5s" repeatCount="indefinite"/>
   </text>
-  <text x="500" y="245" fill="#ff2e4c" filter="url(#glow)" opacity="0">3RD Y34R B.T3CH  /  C0MPUT3R SC!3NC3
+  <text x="500" y="245" fill="#c084fc" filter="url(#glow)" opacity="0">3RD Y34R B.T3CH  /  C0MPUT3R SC!3NC3
     <animateTransform attributeName="transform" type="translate" values="0 0; 0 0; -4 0; 4 0; -3 0; 2 0; 0 0" keyTimes="0;0.80;0.84;0.88;0.92;0.96;1" dur="5.5s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;0;0.9;0.15;0.95;0.2;0" keyTimes="0;0.80;0.84;0.88;0.92;0.96;1" dur="5.5s" repeatCount="indefinite"/>
   </text>
 </g>
-<g font-family="Consolas,Monaco,monospace" font-size="12" letter-spacing="1" fill="#aeb0bb"><text x="35" y="33">&gt; SYSTEM.INIT // DEVELOPER PROFILE</text><text x="965" y="33" text-anchor="end" fill="#ff5264">● ONLINE</text><text x="35" y="335">BUILD • BREAK • LEARN • REPEAT</text><text x="965" y="335" text-anchor="end">EST. 2026</text></g>
+<g font-family="Consolas,Monaco,monospace" font-size="12" letter-spacing="1" fill="#aeb0bb"><text x="35" y="33">&gt; SYSTEM.INIT // DEVELOPER PROFILE</text><text x="965" y="33" text-anchor="end" fill="#c084fc">● ONLINE</text><text x="35" y="335">BUILD • BREAK • LEARN • REPEAT</text><text x="965" y="335" text-anchor="end">EST. 2026</text></g>
 </g></svg>
