@@ -6,7 +6,7 @@
  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#541017" stroke-opacity=".14"/></pattern>
  <clipPath id="frame"><rect width="1000" height="360" rx="18"/></clipPath>
  <clipPath id="glitchSlice1"><rect x="200" y="168" width="600" height="18"><animate attributeName="y" values="168;185;174;196;168" dur="0.45s" repeatCount="indefinite"/></rect></clipPath>
- <clipPath id="glitchSlice2"><rect x="200" y="232" width="600" height="10"><animate attributeName="y" values="232;240;228;236;232" dur="0.38s" repeatCount="indefinite"/></clipPath>
+ <clipPath id="glitchSlice2"><rect x="200" y="232" width="600" height="10"><animate attributeName="y" values="232;240;228;236;232" dur="0.38s" repeatCount="indefinite"/></rect></clipPath>
 </defs>
 <g clip-path="url(#frame)"><rect width="1000" height="360" fill="#050609"/><rect width="1000" height="360" fill="url(#grid)"/><ellipse cx="500" cy="175" rx="420" ry="240" fill="url(#halo)"/>
 <g font-family="monospace" font-size="16" font-weight="600" fill="url(#fade)" opacity=".6">
