@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<div align="center">
+  <img
+    src="./anirudh-code-matrix.svg"
+    alt="Anirudh Anil | Code Matrix"
+    width="100%"
+  />
+</div>
