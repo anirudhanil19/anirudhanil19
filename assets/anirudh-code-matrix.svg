@@ -8,7 +8,7 @@
  <clipPath id="glitchSlice1"><rect x="200" y="168" width="600" height="18"><animate attributeName="y" values="168;185;174;196;168" dur="1.4s" repeatCount="indefinite"/></rect></clipPath>
  <clipPath id="glitchSlice2"><rect x="200" y="232" width="600" height="10"><animate attributeName="y" values="232;240;228;236;232" dur="1.2s" repeatCount="indefinite"/></rect></clipPath>
 </defs>
-<g clip-path="url(#frame)"><rect width="1000" height="360" fill="#050609"/><rect width="1000" height="360" fill="url(#grid)"/><ellipse cx="500" cy="175" rx="420" ry="240" fill="url(#halo)"/>
+<g clip-path="url(#frame)"><rect width="1000" height="360" fill="url(#grid)"/><ellipse cx="500" cy="175" rx="420" ry="240" fill="url(#halo)"/>
 <g font-family="monospace" font-size="16" font-weight="600" fill="url(#fade)" opacity=".6">
 <text x="12" y="-430" opacity="0.64" letter-spacing="1" writing-mode="tb">&lt;10&gt;CBBA&gt;1&lt;&gt;{1}E001BB{}<animate attributeName="y" from="-430" to="410" dur="7.24s" begin="-12.82s" repeatCount="indefinite"/></text>
 <text x="33" y="-430" opacity="0.41" letter-spacing="1" writing-mode="tb">{EBF}C/0//A&gt;EDCAB/D11E1<animate attributeName="y" from="-430" to="410" dur="10.23s" begin="-10.5s" repeatCount="indefinite"/></text>
@@ -95,5 +95,4 @@
   </text>
 </g>
 <g font-family="Consolas,Monaco,monospace" font-size="12" letter-spacing="1" fill="#aeb0bb"><text x="35" y="33">&gt; SYSTEM.INIT // DEVELOPER PROFILE</text><text x="965" y="33" text-anchor="end" fill="#ff5264">● ONLINE</text><text x="35" y="335">BUILD • BREAK • LEARN • REPEAT</text><text x="965" y="335" text-anchor="end">EST. 2026</text></g>
-<rect x="1" y="1" width="998" height="358" rx="17" fill="none" stroke="#38303b" stroke-width="2"/>
 </g></svg>
